@@ -62,7 +62,7 @@ def put(b, m):
     if p in PR and m[-1] >> 2 == PR[p]: p = p.upper()
     b[m[-1]] = p
 class X(Exception): pass
-CAP = 30000
+CAP = 100000
 N = 0
 def sh(b, s, d, a, be):
     global N
