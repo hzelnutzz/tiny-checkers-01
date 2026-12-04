@@ -62,7 +62,7 @@ def put(b, m):
     if p in PR and m[-1] >> 2 == PR[p]: p = p.upper()
     b[m[-1]] = p
 class X(Exception): pass
-CAP = 100000
+CAP = 40000
 N = 0
 def sh(b, s, d, a, be):
     global N
@@ -88,7 +88,7 @@ def best(b, s, lg):
     ms = sorted(zip(lg, [[IX[q[j:j + 2]] for j in range(0, len(q), 2)] for q in lg]), key=lambda x: -len(x[1]))
     N = 0
     bm = lg[0]
-    for d in range(1, 40):
+    for d in range(1, 22):
         try:
             a = -1000000
             cb, cv = lg[0], -1000000
